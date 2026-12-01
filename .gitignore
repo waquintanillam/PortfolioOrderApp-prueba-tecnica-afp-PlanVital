@@ -1,0 +1,35 @@
+# --- Salida de compilacion ---
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# --- Visual Studio / editores ---
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- Migracion de Visual Studio (no forman parte de la entrega) ---
+Backup/
+UpgradeLog*.htm
+UpgradeLog*.XML
+_UpgradeReport_Files/
+
+# --- Datos generados en tiempo de ejecucion ---
+# Log de auditoria y comprobantes subidos: son datos de ejecucion, no codigo.
+**/App_Data/compliance_audit.log
+**/App_Data/uploads/
+
+# --- Resultados de pruebas y cobertura ---
+TestResults/
+*.trx
+coverage*.xml
+coverage*.json
+
+# --- Paquetes y varios ---
+*.nupkg
+packages/
+.DS_Store
+Thumbs.db

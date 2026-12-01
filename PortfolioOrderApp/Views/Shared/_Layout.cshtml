@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Portfolio Order App</title>
+</head>
+<body>
+    <nav>
+        <a asp-controller="Instruments" asp-action="Index">Instrumentos</a> |
+        <a asp-controller="OrderTicket" asp-action="Index">Orden en curso</a> |
+        <a asp-controller="Deposits" asp-action="Index">Depositos</a>
+    </nav>
+    <hr />
+    @RenderBody()
+</body>
+</html>

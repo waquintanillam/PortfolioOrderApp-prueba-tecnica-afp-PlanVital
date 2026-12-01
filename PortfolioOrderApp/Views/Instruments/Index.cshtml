@@ -1,0 +1,35 @@
+@model System.Collections.Generic.List<PortfolioOrderApp.Models.Instrument>
+
+<h1>Catalogo de instrumentos</h1>
+
+<table>
+    <tr>
+        <th>Ticker</th>
+        <th>Nombre</th>
+        <th>Tipo</th>
+        <th>Precio</th>
+        <th></th>
+    </tr>
+    @foreach (var instrument in Model)
+    {
+        <tr>
+            <td>@instrument.Ticker</td>
+            <td>@instrument.Name</td>
+            <td>@instrument.AssetType</td>
+            <td>@instrument.Price.ToString("C")</td>
+            <td>
+                <form asp-controller="OrderTicket" asp-action="Add" method="post">
+                    <input type="hidden" name="instrumentId" value="@instrument.Id" />
+                    <select name="side">
+                        <option value="Compra">Compra</option>
+                        <option value="Venta">Venta</option>
+                    </select>
+                    <input type="number" name="quantity" value="1" min="1" />
+                    <button type="submit">Agregar a orden</button>
+                </form>
+            </td>
+        </tr>
+    }
+</table>
+
+<p><a asp-controller="OrderTicket" asp-action="Index">Ver orden actual</a></p>
